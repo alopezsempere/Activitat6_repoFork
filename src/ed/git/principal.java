@@ -126,7 +126,7 @@ public class principal {
 		}
 
 		private static void AlumneFila2PC2() {
-
+                System.out.println("Hola, soy german feliz año nuevo");
 		}
 
 		private static void AlumneFila2PC3() {
