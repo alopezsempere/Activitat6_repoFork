@@ -67,7 +67,10 @@ El mètode imprimirà el teu nom i una felicitació i desig per a l'Any Nou.
 #### AlumneFila2 PC4:
 
 
-#### AlumneFila2 PC5:
+#### AlumneFila2 PC5: 
+Pablo Cabezas
+He afegit el meu mètode AlumneFila2PC5() imprimint el meu nom i una felicitació de Any Nou.
+
 
 
 #### AlumneFila2 PC6:
