@@ -138,8 +138,11 @@ public class principal {
 		}
 
 		private static void AlumneFila2PC5() {
+			    System.out.println("Pablo Cabezas Serrano");
+			    System.out.println("Feliç Any Nou!");
+			}
 
-		}
+
 
 		private static void AlumneFila2PC6() {
 
