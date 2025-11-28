@@ -176,7 +176,10 @@ public class principal {
 		}
 
 		private static void AlumneFila4PC2() {
-
+			System.out.println("-------------------------------------");
+			System.out.println("Hola soy Marc Frasés Castro");
+			System.out.println("¡Feliz año nuevo 2026!, mi proposito es mejorar en mi mismo");
+			System.out.println("-------------------------------------");
 		}
 
 		private static void AlumneFila4PC3() {
