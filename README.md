@@ -53,8 +53,11 @@ El mètode imprimirà el teu nom i una felicitació i desig per a l'Any Nou.
 
 
 #### AlumneFila1 PC6:
+He clonado este repositorio, creado una rama con mi nombre,editar el fichero del proyecto .java para que desee un feliz año nuevo 2026, mi nombre, y mi deseo de año nuevo, he subido los archivos, a github y por ultimo he modificado este README
+<<<<<<< HEAD
+=======
 
-
+>>>>>>> andres
 #### AlumneFila2 PC1:
 
 
