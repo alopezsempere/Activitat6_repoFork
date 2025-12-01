@@ -42,6 +42,7 @@ El mètode imprimirà el teu nom i una felicitació i desig per a l'Any Nou.
 
 #### AlumneFila1 PC2:
 
+Alonso Nuñez
 
 #### AlumneFila1 PC3:
 
