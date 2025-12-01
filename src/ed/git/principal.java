@@ -101,7 +101,8 @@ public class principal {
 		}
 
 		private static void AlumneFila1PC2() {
-
+		System.out.println("Mi nombre es Alonso Nuñez");
+		System.out.println("Mi deseo es poder seguir vivo");
 		}
 
 		private static void AlumneFila1PC3() {
